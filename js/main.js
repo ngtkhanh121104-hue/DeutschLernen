@@ -828,10 +828,12 @@ function initVerbTables() {
             "haben",
             "sein",
             "können",
+            "dürfen",
+            "müssen",
             "wollen",
+            "sollen",
             "mögen"
         ];
-
         const preteriteVerbs = preteriteOrder
             .map(infinitive =>
                 verbs.find(verb =>

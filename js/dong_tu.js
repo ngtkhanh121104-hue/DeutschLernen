@@ -742,7 +742,15 @@ window.verbData.push(
             ihr: "dürft",
             sieSie: "dürfen"
         },
-
+        preterite: {
+            ich: "durfte",
+            du: "durftest",
+            erSieEs: "durfte",
+            wir: "durften",
+            ihr: "durftet",
+            sieSie: "durften"
+        },
+        preteriteExample: "Ich durfte gestern nicht kommen.",
         perfect: {},
 
         changedParts: {
@@ -817,7 +825,15 @@ window.verbData.push(
             ihr: "müsst",
             sieSie: "müssen"
         },
-
+        preterite: {
+            ich: "musste",
+            du: "musstest",
+            erSieEs: "musste",
+            wir: "mussten",
+            ihr: "musstet",
+            sieSie: "mussten"
+        },
+        preteriteExample: "Ich musste gestern lange arbeiten.",
         perfect: {},
 
         changedParts: {
@@ -846,7 +862,15 @@ window.verbData.push(
             ihr: "sollt",
             sieSie: "sollen"
         },
-
+        preterite: {
+            ich: "sollte",
+            du: "solltest",
+            erSieEs: "sollte",
+            wir: "sollten",
+            ihr: "solltet",
+            sieSie: "sollten"
+        },
+        preteriteExample: "Ich sollte gestern zum Arzt gehen.",
         perfect: {},
 
         changedParts: {
